@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T17:44:17.861Z",
+  "lastUpdated": "2026-12-12T16:37:17.918Z",
   "total": 65,
   "articles": [
     {
@@ -11,9 +11,9 @@
       "authors": [
         "langgenius"
       ],
-      "score": 162858,
+      "score": 162900,
       "language": "Python",
-      "forks": 25760,
+      "forks": 25770,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -27,9 +27,9 @@
       "authors": [
         "bytedance"
       ],
-      "score": 86378,
+      "score": 86391,
       "language": "Python",
-      "forks": 12230,
+      "forks": 12233,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -43,9 +43,9 @@
       "authors": [
         "unslothai"
       ],
-      "score": 83329,
+      "score": 83593,
       "language": "Python",
-      "forks": 8022,
+      "forks": 7987,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -59,9 +59,9 @@
       "authors": [
         "headroomlabs-ai"
       ],
-      "score": 81908,
+      "score": 81961,
       "language": "Python",
-      "forks": 6482,
+      "forks": 6484,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -75,9 +75,9 @@
       "authors": [
         "hiyouga"
       ],
-      "score": 76500,
+      "score": 76524,
       "language": "Python",
-      "forks": 9441,
+      "forks": 9459,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -91,9 +91,9 @@
       "authors": [
         "jeecgboot"
       ],
-      "score": 48780,
+      "score": 48783,
       "language": "Java",
-      "forks": 16219,
+      "forks": 16220,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -107,9 +107,9 @@
       "authors": [
         "AstrBotDevs"
       ],
-      "score": 48302,
+      "score": 48336,
       "language": "Python",
-      "forks": 3788,
+      "forks": 3792,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -123,9 +123,9 @@
       "authors": [
         "Tencent"
       ],
-      "score": 39359,
+      "score": 39393,
       "language": "Go",
-      "forks": 5609,
+      "forks": 5618,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -139,9 +139,9 @@
       "authors": [
         "CopilotKit"
       ],
-      "score": 39243,
+      "score": 39256,
       "language": "TypeScript",
-      "forks": 4895,
+      "forks": 4898,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -155,9 +155,9 @@
       "authors": [
         "khoj-ai"
       ],
-      "score": 38424,
+      "score": 38430,
       "language": "Python",
-      "forks": 2591,
+      "forks": 2592,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -171,7 +171,7 @@
       "authors": [
         "reworkd"
       ],
-      "score": 36264,
+      "score": 36268,
       "language": "TypeScript",
       "forks": 9138,
       "source": "GitHub Trending",
@@ -187,9 +187,9 @@
       "authors": [
         "zeroclaw-labs"
       ],
-      "score": 33746,
+      "score": 33749,
       "language": "Rust",
-      "forks": 5085,
+      "forks": 5087,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -203,9 +203,9 @@
       "authors": [
         "walkinglabs"
       ],
-      "score": 27112,
+      "score": 27137,
       "language": "TypeScript",
-      "forks": 3137,
+      "forks": 3139,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -219,7 +219,7 @@
       "authors": [
         "vanna-ai"
       ],
-      "score": 23782,
+      "score": 23780,
       "language": "Python",
       "forks": 2554,
       "source": "GitHub Trending",
@@ -235,12 +235,36 @@
       "authors": [
         "thesysdev"
       ],
-      "score": 22708,
+      "score": 23029,
       "language": "TypeScript",
-      "forks": 1762,
+      "forks": 1699,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
+    },
+    {
+      "id": "",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
     },
     {
       "id": "",
@@ -812,30 +836,6 @@
       "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the re",
       "url": "https://huggingface.co/papers/",
       "publishedAt": "2026-12-08T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "强化学习",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
-      "summary": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step gener",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-08T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "模型训练与优化",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
-      "summary": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen for",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-11-26T19:00:00.000Z",
       "authors": [],
       "score": 0,
       "source": "Hugging Face Daily Papers",
