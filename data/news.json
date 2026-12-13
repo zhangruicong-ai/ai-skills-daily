@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:37:17.918Z",
+  "lastUpdated": "2026-12-13T15:39:34.967Z",
   "total": 65,
   "articles": [
     {
@@ -11,9 +11,9 @@
       "authors": [
         "langgenius"
       ],
-      "score": 162900,
+      "score": 162969,
       "language": "Python",
-      "forks": 25770,
+      "forks": 25787,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -27,9 +27,9 @@
       "authors": [
         "bytedance"
       ],
-      "score": 86391,
+      "score": 86408,
       "language": "Python",
-      "forks": 12233,
+      "forks": 12243,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -43,9 +43,9 @@
       "authors": [
         "unslothai"
       ],
-      "score": 83593,
+      "score": 83792,
       "language": "Python",
-      "forks": 7987,
+      "forks": 7924,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -59,9 +59,9 @@
       "authors": [
         "headroomlabs-ai"
       ],
-      "score": 81961,
+      "score": 82016,
       "language": "Python",
-      "forks": 6484,
+      "forks": 6492,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -75,9 +75,9 @@
       "authors": [
         "hiyouga"
       ],
-      "score": 76524,
+      "score": 76542,
       "language": "Python",
-      "forks": 9459,
+      "forks": 9641,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -91,7 +91,7 @@
       "authors": [
         "jeecgboot"
       ],
-      "score": 48783,
+      "score": 48785,
       "language": "Java",
       "forks": 16220,
       "source": "GitHub Trending",
@@ -107,9 +107,9 @@
       "authors": [
         "AstrBotDevs"
       ],
-      "score": 48336,
+      "score": 48360,
       "language": "Python",
-      "forks": 3792,
+      "forks": 3803,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -123,9 +123,9 @@
       "authors": [
         "Tencent"
       ],
-      "score": 39393,
+      "score": 39425,
       "language": "Go",
-      "forks": 5618,
+      "forks": 5625,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -139,9 +139,9 @@
       "authors": [
         "CopilotKit"
       ],
-      "score": 39256,
+      "score": 39262,
       "language": "TypeScript",
-      "forks": 4898,
+      "forks": 4902,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -155,9 +155,9 @@
       "authors": [
         "khoj-ai"
       ],
-      "score": 38430,
+      "score": 38440,
       "language": "Python",
-      "forks": 2592,
+      "forks": 2594,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -187,9 +187,9 @@
       "authors": [
         "zeroclaw-labs"
       ],
-      "score": 33749,
+      "score": 33760,
       "language": "Rust",
-      "forks": 5087,
+      "forks": 5089,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -203,9 +203,9 @@
       "authors": [
         "walkinglabs"
       ],
-      "score": 27137,
+      "score": 27156,
       "language": "TypeScript",
-      "forks": 3139,
+      "forks": 3141,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -235,9 +235,9 @@
       "authors": [
         "thesysdev"
       ],
-      "score": 23029,
+      "score": 23323,
       "language": "TypeScript",
-      "forks": 1699,
+      "forks": 1642,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
