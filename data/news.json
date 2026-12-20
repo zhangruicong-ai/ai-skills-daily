@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T07:31:59.423Z",
+  "lastUpdated": "2026-12-20T07:41:52.002Z",
   "total": 65,
   "articles": [
     {
@@ -11,9 +11,9 @@
       "authors": [
         "langgenius"
       ],
-      "score": 163318,
+      "score": 163369,
       "language": "Python",
-      "forks": 25897,
+      "forks": 25899,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -27,9 +27,9 @@
       "authors": [
         "bytedance"
       ],
-      "score": 86610,
+      "score": 86637,
       "language": "Python",
-      "forks": 12297,
+      "forks": 12315,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -43,9 +43,9 @@
       "authors": [
         "unslothai"
       ],
-      "score": 84656,
+      "score": 84738,
       "language": "Python",
-      "forks": 7922,
+      "forks": 7937,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -59,9 +59,9 @@
       "authors": [
         "headroomlabs-ai"
       ],
-      "score": 82294,
+      "score": 82347,
       "language": "Python",
-      "forks": 6532,
+      "forks": 6540,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -75,7 +75,7 @@
       "authors": [
         "hiyouga"
       ],
-      "score": 76616,
+      "score": 76628,
       "language": "Python",
       "forks": 9468,
       "source": "GitHub Trending",
@@ -91,9 +91,9 @@
       "authors": [
         "jeecgboot"
       ],
-      "score": 48836,
+      "score": 48844,
       "language": "Java",
-      "forks": 16213,
+      "forks": 16212,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -107,9 +107,9 @@
       "authors": [
         "AstrBotDevs"
       ],
-      "score": 48575,
+      "score": 48610,
       "language": "Python",
-      "forks": 3840,
+      "forks": 3852,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -123,9 +123,9 @@
       "authors": [
         "Tencent"
       ],
-      "score": 39693,
+      "score": 39713,
       "language": "Go",
-      "forks": 5690,
+      "forks": 5693,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -139,25 +139,25 @@
       "authors": [
         "CopilotKit"
       ],
-      "score": 39327,
+      "score": 39344,
       "language": "TypeScript",
-      "forks": 4919,
+      "forks": 4916,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
     },
     {
       "id": "396569538",
-      "title": "khoj - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonom",
-      "summary": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+      "title": "khoj - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claud",
+      "summary": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
       "url": "https://github.com/khoj-ai/khoj",
       "publishedAt": "2021-08-16T01:48:44Z",
       "authors": [
         "khoj-ai"
       ],
-      "score": 38487,
+      "score": 38500,
       "language": "Python",
-      "forks": 2608,
+      "forks": 2609,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -171,9 +171,9 @@
       "authors": [
         "reworkd"
       ],
-      "score": 36261,
+      "score": 36263,
       "language": "TypeScript",
-      "forks": 9128,
+      "forks": 9127,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -187,9 +187,9 @@
       "authors": [
         "zeroclaw-labs"
       ],
-      "score": 33820,
+      "score": 33832,
       "language": "Rust",
-      "forks": 5099,
+      "forks": 5103,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -203,9 +203,9 @@
       "authors": [
         "walkinglabs"
       ],
-      "score": 27319,
+      "score": 27345,
       "language": "TypeScript",
-      "forks": 3153,
+      "forks": 3156,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -219,9 +219,9 @@
       "authors": [
         "thesysdev"
       ],
-      "score": 24489,
+      "score": 24588,
       "language": "TypeScript",
-      "forks": 1627,
+      "forks": 1637,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -235,9 +235,9 @@
       "authors": [
         "vanna-ai"
       ],
-      "score": 23772,
+      "score": 23771,
       "language": "Python",
-      "forks": 2553,
+      "forks": 2554,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
