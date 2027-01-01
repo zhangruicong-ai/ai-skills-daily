@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T09:00:39.196Z",
+  "lastUpdated": "2027-01-01T09:24:28.346Z",
   "total": 65,
   "articles": [
     {
@@ -11,9 +11,9 @@
       "authors": [
         "langgenius"
       ],
-      "score": 164024,
+      "score": 164063,
       "language": "Python",
-      "forks": 26073,
+      "forks": 26083,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -27,9 +27,9 @@
       "authors": [
         "bytedance"
       ],
-      "score": 87965,
+      "score": 88456,
       "language": "Python",
-      "forks": 12609,
+      "forks": 12676,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -43,9 +43,9 @@
       "authors": [
         "unslothai"
       ],
-      "score": 86118,
+      "score": 86309,
       "language": "Python",
-      "forks": 8090,
+      "forks": 8109,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -59,9 +59,9 @@
       "authors": [
         "headroomlabs-ai"
       ],
-      "score": 82838,
+      "score": 82881,
       "language": "Python",
-      "forks": 6599,
+      "forks": 6605,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -75,9 +75,9 @@
       "authors": [
         "hiyouga"
       ],
-      "score": 76758,
+      "score": 76766,
       "language": "Python",
-      "forks": 9517,
+      "forks": 9522,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -91,9 +91,9 @@
       "authors": [
         "AstrBotDevs"
       ],
-      "score": 49034,
+      "score": 49058,
       "language": "Python",
-      "forks": 3933,
+      "forks": 3938,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -107,9 +107,9 @@
       "authors": [
         "jeecgboot"
       ],
-      "score": 48939,
+      "score": 48942,
       "language": "Java",
-      "forks": 16207,
+      "forks": 16209,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -123,9 +123,9 @@
       "authors": [
         "Tencent"
       ],
-      "score": 40340,
+      "score": 40610,
       "language": "Go",
-      "forks": 5826,
+      "forks": 5866,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -139,9 +139,9 @@
       "authors": [
         "CopilotKit"
       ],
-      "score": 39477,
+      "score": 39482,
       "language": "TypeScript",
-      "forks": 4951,
+      "forks": 4958,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -155,7 +155,7 @@
       "authors": [
         "khoj-ai"
       ],
-      "score": 38577,
+      "score": 38585,
       "language": "Python",
       "forks": 2614,
       "source": "GitHub Trending",
@@ -171,9 +171,9 @@
       "authors": [
         "reworkd"
       ],
-      "score": 36258,
+      "score": 36257,
       "language": "TypeScript",
-      "forks": 9115,
+      "forks": 9112,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -187,9 +187,9 @@
       "authors": [
         "zeroclaw-labs"
       ],
-      "score": 33958,
+      "score": 33972,
       "language": "Rust",
-      "forks": 5143,
+      "forks": 5144,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -203,9 +203,9 @@
       "authors": [
         "BitterSecurity"
       ],
-      "score": 32576,
+      "score": 33434,
       "language": "Python",
-      "forks": 5725,
+      "forks": 5918,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -219,9 +219,9 @@
       "authors": [
         "thesysdev"
       ],
-      "score": 28949,
+      "score": 29269,
       "language": "TypeScript",
-      "forks": 1870,
+      "forks": 1886,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
@@ -235,12 +235,360 @@
       "authors": [
         "walkinglabs"
       ],
-      "score": 27704,
+      "score": 27715,
       "language": "TypeScript",
-      "forks": 3193,
+      "forks": 3194,
       "source": "GitHub Trending",
       "category": "AI 开源项目",
       "type": "github"
+    },
+    {
+      "id": "",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each s",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed m",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal unde",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanent",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for s",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "模型训练与优化",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms dis",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by Oracle Approximating Shrinkage. Any positive-definite metric preserves every sta",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "强化学习",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "数据处理与检索",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first opt",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belo",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+      "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work fro",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "其他 AI 研究",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally requir",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey exami",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochasti",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "AI Agent",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogue",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-25T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "AI Agent",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulato",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by mult",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Weight-Space Programming as Compilation",
+      "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interlea",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+      "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands ",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "多模态 AI",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "summary": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it col",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
+    },
+    {
+      "id": "",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "summary": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Caption",
+      "url": "https://huggingface.co/papers/",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "authors": [],
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "category": "LLM / 大语言模型",
+      "type": "paper"
     },
     {
       "id": "",
@@ -492,354 +840,6 @@
       "score": 0,
       "source": "Hugging Face Daily Papers",
       "category": "多模态 AI",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
-      "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components. We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. Comprising 67 tasks curated from measured drawings, technical m",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each refe",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "模型训练与优化",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "AI Agent",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "OCR Without Neural Nets",
-      "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins.",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-29T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "模型训练与优化",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
-      "summary": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expres",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection. During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches. At query time, integrated gradien",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-18T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "多模态 AI",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning tha",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-ma",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
-      "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECA",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-29T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "强化学习",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all vie",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where th",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inferen",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-      "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another, which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. ",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does no",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "AI Agent",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale tem",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap m",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framew",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the servin",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synt",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-23T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-      "summary": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-      "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a de",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 task",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-23T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "AI Agent",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
-      "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grou",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "多模态 AI",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-      "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative backg",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Density of positive metric entropy in convex billiards",
-      "summary": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also C^infty dense. We use equality of action at consecutive phases of a periodic orbit to join their invarian",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "其他 AI 研究",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input ke",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "多模态 AI",
-      "type": "paper"
-    },
-    {
-      "id": "",
-      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
-      "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes ",
-      "url": "https://huggingface.co/papers/",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "authors": [],
-      "score": 0,
-      "source": "Hugging Face Daily Papers",
-      "category": "LLM / 大语言模型",
       "type": "paper"
     }
   ]
